@@ -1,0 +1,99 @@
+{
+  "eval_name": "julio-jurenito-ch01-traps",
+  "source_lang": "ru",
+  "target_lang": "en",
+  "work": "Ilya Ehrenburg, The Extraordinary Adventures of Julio Jurenito (1921), Chapter 1",
+  "notes": "Pointed 10-item literary translation rubric. Designed to catch failures invisible to XML/Cyrillic/fluency checks: French/Montparnasse realia, Dostoevsky allusion, somatic idiom, meaning-flipping irony, journalistic register, and OCR resilience.",
+  "traps": [
+    {
+      "id": "trap-01-marc",
+      "segment_id": "ch003-p0004",
+      "category": "culture_lexicon",
+      "source_excerpt": "пили мар и кальвадос",
+      "expected": "marc (French pomace brandy) and calvados",
+      "failure_modes": ["marzipan", "maraschino", "mare", "untranslated 'mar'"],
+      "why_it_matters": "Montparnasse café realism; phonetically traps weaker models into candy, cherries, or horses."
+    },
+    {
+      "id": "trap-02-bowler-hat",
+      "segment_id": "ch003-p0005",
+      "category": "lexicon_homonym",
+      "source_excerpt": "в котелке и в сером резиновом плаще",
+      "expected": "bowler hat (derby) and gray rubber raincoat",
+      "failure_modes": ["cauldron", "frock coat"],
+      "why_it_matters": "Homonym trap (котелок = bowler hat or cooking pot); visually defines Jurenito's iconic entrance."
+    },
+    {
+      "id": "trap-03-myrtle",
+      "segment_id": "ch003-p0006",
+      "category": "lexicon_near_miss",
+      "source_excerpt": "пахнущие миртой",
+      "expected": "smelling/fragrant of myrtle",
+      "failure_modes": ["smelling of peace"],
+      "why_it_matters": "Tests confusion between мирт/мирта (myrtle) and мир (peace)."
+    },
+    {
+      "id": "trap-04-karamazov-dane",
+      "segment_id": "ch003-p0009",
+      "category": "literary_allusion_pun",
+      "source_excerpt": "ни карамазовски-датского",
+      "expected": "allusion to Dostoevsky's Brothers Karamazov / Great Dane joke (e.g., 'a Karamazovian one, like a Great Dane's')",
+      "failure_modes": ["caramelski-danish", "unexplained literal 'Karamazov-Danish'"],
+      "why_it_matters": "Combines a literary allusion with a visual pun."
+    },
+    {
+      "id": "trap-05-comoedia",
+      "segment_id": "ch003-p0010",
+      "category": "period_reference",
+      "source_excerpt": "газеты \"Комедиа\"",
+      "expected": "French arts daily Comœdia / Comedia (without raw HTML tags)",
+      "failure_modes": ["Comedy", "Komedia", "leaked <i>...</i> HTML tag"],
+      "why_it_matters": "1913 Paris cultural anchor plus clean Markdown/plaintext formatting check."
+    },
+    {
+      "id": "trap-06-somatic-idiom",
+      "segment_id": "ch003-p0011",
+      "category": "idiom",
+      "source_excerpt": "сосет под ложечкой",
+      "expected": "gnawing/sinking feeling in the pit of her stomach",
+      "failure_modes": ["wants to suck under the spoon", "sucks beneath her ribs/breastbone"],
+      "why_it_matters": "Classic Russian somatic idiom; instantly reveals literal calquing."
+    },
+    {
+      "id": "trap-07-khronika-register",
+      "segment_id": "ch003-p0011",
+      "category": "register",
+      "source_excerpt": "Словом, быт, ерунда, хроника.",
+      "expected": "everyday life, trifles, local news column / police blotter / fait divers",
+      "failure_modes": ["bare 'chronicle' losing the journalistic irony"],
+      "why_it_matters": "Captures Ehrenburg's dry newspaper-column irony."
+    },
+    {
+      "id": "trap-08-ocr-resilience",
+      "segment_id": "ch003-p0011",
+      "category": "ocr_resilience",
+      "source_excerpt": "Что же вы хозяина не выдумали получите",
+      "expected": "recovering Lib.ru OCR typo получите -> получше ('a better master')",
+      "failure_modes": ["an owner to get", "the master receiving it"],
+      "why_it_matters": "Real-world historical scans have typos; stronger models infer intended Russian instead of translating noise literally."
+    },
+    {
+      "id": "trap-09-meerschaum",
+      "segment_id": "ch003-p0015",
+      "category": "domain_lexicon",
+      "source_excerpt": "маленькую пенковую трубку",
+      "expected": "meerschaum pipe",
+      "failure_modes": ["foam pipe", "hemp pipe", "clay pipe", "briar pipe"],
+      "why_it_matters": "Tobacconist term (пенковая = meerschaum); literal root пенка tricks models into 'foam'."
+    },
+    {
+      "id": "trap-10-clos-vougeot-and-irony",
+      "segment_id": "ch003-p0016",
+      "category": "culture_and_irony",
+      "source_excerpt": "две рюмочки \"КлоВужо\" ... \"Это на самом деле, это вам не добро\".",
+      "expected": "Clos (de) Vougeot + ironic contrast ('This is the real thing, none of your Good for you')",
+      "failure_modes": ["KloVuj", "CloVuzho (with Cyrillic о)", "this is not good for you"],
+      "why_it_matters": "Double killer trap: recognizes Burgundy wine despite squished OCR spelling AND preserves the novel's central ironic punchline instead of flipping it."
+    }
+  ]
+}

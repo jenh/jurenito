@@ -1,0 +1,260 @@
+[
+  {
+    "source_term": "Учитель",
+    "target_term": "Teacher",
+    "category": "person",
+    "notes": "Recurring character referenced 273 times; context indicates a figure whose judgments are lost to the narrator."
+  },
+  {
+    "source_term": "Хуренито",
+    "target_term": "Jurenito",
+    "category": "person",
+    "notes": "Protagonist / Teacher (Julio Jurenito); standard English spelling of Хуренито."
+  },
+  {
+    "source_term": "Куль",
+    "target_term": "Cool",
+    "category": "person",
+    "notes": "American missionary/capitalist character (Mr. Cool); pun on English 'cool'."
+  },
+  {
+    "source_term": "Куля",
+    "target_term": "Cool",
+    "category": "person",
+    "notes": "Genitive case of Мистер Куль (Mr. Cool) — same character."
+  },
+  {
+    "source_term": "Дале",
+    "target_term": "Delhaie",
+    "category": "person",
+    "notes": "French disciple (Monsieur Delhaie); OCR variant of Дэле."
+  },
+  {
+    "source_term": "Дэле",
+    "target_term": "Delhaie",
+    "category": "person",
+    "notes": "French disciple (Monsieur Delhaie)."
+  },
+  {
+    "source_term": "Айша",
+    "target_term": "Aisha",
+    "category": "person",
+    "notes": "Minor character mentioned 61 times; associated with emotional distress ('плакать') and described with sensory details."
+  },
+  {
+    "source_term": "Европеа",
+    "target_term": "Europe",
+    "category": "place",
+    "notes": "Mentioned 39 times in geopolitical context (e.g., 'в Париже, в Мек...'); likely refers to broader European setting."
+  },
+  {
+    "source_term": "Алексей Спиридонович",
+    "target_term": "Alexei Spiridonovich",
+    "category": "person",
+    "notes": "Full name referenced 55 times; context specifies birthplace (Ельце) and childhood spent there."
+  },
+  {
+    "source_term": "Париж",
+    "target_term": "Paris",
+    "category": "place",
+    "notes": "Primary setting; appears 40 times across 18 chapters."
+  },
+  {
+    "source_term": "России",
+    "target_term": "Russia",
+    "category": "place",
+    "notes": "Country; genitive case of Россия. Referenced as the Teacher's final home."
+  },
+  {
+    "source_term": "Эрколе",
+    "target_term": "Ercole",
+    "category": "person",
+    "notes": "Character (Ercole Bambuchi); appears 61 times across 16 chapters."
+  },
+  {
+    "source_term": "Хулио Хуренито",
+    "target_term": "Julio Jurenito",
+    "category": "person",
+    "notes": "Protagonist/Teacher; full name."
+  },
+  {
+    "source_term": "Шмидт",
+    "target_term": "Schmidt",
+    "category": "person",
+    "notes": "Character (Karl Schmidt); surname used frequently (58 times)."
+  },
+  {
+    "source_term": "Алексея Спиридоновича",
+    "target_term": "Alexei Spiridonovich",
+    "category": "person",
+    "notes": "Character; accusative case of known term Алексей Спиридонович."
+  },
+  {
+    "source_term": "Спиридонович",
+    "target_term": "Spiridonovich",
+    "category": "person",
+    "notes": "Patronymic used as shorthand for Alexei Spiridonovich (28 occurrences)."
+  },
+  {
+    "source_term": "Айши",
+    "target_term": "Aisha",
+    "category": "person",
+    "notes": "Character; genitive case of known term Айша (Aisha)."
+  },
+  {
+    "source_term": "Москву",
+    "target_term": "Moscow",
+    "category": "place",
+    "notes": "Capital city of Russia, appears as accusative case"
+  },
+  {
+    "source_term": "Германии",
+    "target_term": "Germany",
+    "category": "place",
+    "notes": "Genitive form of Germany"
+  },
+  {
+    "source_term": "Айшу",
+    "target_term": "Aisha",
+    "category": "person",
+    "notes": "Accusative form of Aisha"
+  },
+  {
+    "source_term": "Франции",
+    "target_term": "France",
+    "category": "place",
+    "notes": "Genitive form of France"
+  },
+  {
+    "source_term": "Айше",
+    "target_term": "Aisha",
+    "category": "person",
+    "notes": "Dative form of Aisha"
+  },
+  {
+    "source_term": "Алексею Спиридоновичу",
+    "target_term": "Alexei Spiridonovich",
+    "category": "person",
+    "notes": "Dative form of Alexei Spiridonovich"
+  },
+  {
+    "source_term": "Кулем",
+    "target_term": "Cool",
+    "category": "person",
+    "notes": "Instrumental case of Mr. Cool"
+  },
+  {
+    "source_term": "Кулю",
+    "target_term": "Cool",
+    "category": "person",
+    "notes": "Dative case of Mr. Cool"
+  },
+  {
+    "source_term": "Айшой",
+    "target_term": "Aisha",
+    "category": "person",
+    "notes": "Accusative form of Aisha"
+  },
+  {
+    "source_term": "Италии",
+    "target_term": "Italy",
+    "category": "place",
+    "notes": "Genitive form of Italy"
+  },
+  {
+    "source_term": "Эренбург",
+    "target_term": "Ehrenburg",
+    "category": "person",
+    "notes": "Author/narrator Ilya Ehrenburg (1921)"
+  },
+  {
+    "source_term": "Америке",
+    "target_term": "America",
+    "category": "place",
+    "notes": "Prepositional case of Америка; refers to the United States in context."
+  },
+  {
+    "source_term": "Христа",
+    "target_term": "Christ",
+    "category": "term",
+    "notes": "Genitive case of Христос; appears in artistic/religious context (\"Castilian Christ\")."
+  },
+  {
+    "source_term": "Ротонде",
+    "target_term": "Rotonde",
+    "category": "place",
+    "notes": "Prepositional case of Ротонда; café name \"La Rotonde\" on Boulevard Montparnasse, Paris."
+  },
+  {
+    "source_term": "Сенегал",
+    "target_term": "Senegal",
+    "category": "place",
+    "notes": "Country in West Africa; appears in list of global locations."
+  },
+  {
+    "source_term": "Люси",
+    "target_term": "Lucy",
+    "category": "person",
+    "notes": "Character: Mademoiselle Lucy, fiancée of Monsieur Paul."
+  },
+  {
+    "source_term": "Мексике",
+    "target_term": "Mexico",
+    "category": "place",
+    "notes": "Prepositional case of Мексика; country appearing in adventure itinerary."
+  },
+  {
+    "source_term": "Мистер Куль",
+    "target_term": "Mr. Cool",
+    "category": "person",
+    "notes": "Full honorific form for American missionary/capitalist Mr. Cool."
+  },
+  {
+    "source_term": "Общества",
+    "target_term": "Society",
+    "category": "term",
+    "notes": "Refers to 'Society of the Rational Placement of Small Trade' mentioned in Paris 1913 context."
+  },
+  {
+    "source_term": "Лондоне",
+    "target_term": "London",
+    "category": "place",
+    "notes": "Location where advertisements were vandalized by Russian anarchists."
+  },
+  {
+    "source_term": "Тишин",
+    "target_term": "Tishin",
+    "category": "person",
+    "notes": "Alexei Spiridonovich Tishin (Russian disciple)."
+  },
+  {
+    "source_term": "Африке",
+    "target_term": "Africa",
+    "category": "place",
+    "notes": "Context involves colonial concerns and European powers' colonies in Africa."
+  },
+  {
+    "source_term": "Свобода",
+    "target_term": "Freedom",
+    "category": "term",
+    "notes": "Recurring thematic term appearing in philosophical context."
+  },
+  {
+    "source_term": "Испании",
+    "target_term": "Spain",
+    "category": "place",
+    "notes": "Referenced in context of a man born thirty years prior."
+  },
+  {
+    "source_term": "Марсельезу",
+    "target_term": "Marseillaise",
+    "category": "term",
+    "notes": "Refers to the French national anthem 'La Marseillaise'."
+  },
+  {
+    "source_term": "Эрколе Бамбучи",
+    "target_term": "Ercole Bambucci",
+    "category": "person",
+    "notes": "Italian disciple (Ercole Bambucci)."
+  }
+]
