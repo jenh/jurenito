@@ -64,6 +64,25 @@ What separated **12 models in minutes for pennies** was a **10-item pointed trap
 
 ---
 
+## Session Timeline (Dec 29, 2026, EST)
+
+**53 minutes, 28 seconds** wall-clock from first prompt to finished full-novel English and bilingual EPUB/PDFs (**~19 minutes** of actual compute; the remaining time was choosing models, editing the glossary, and reading results).
+
+| Milestone | Time (EST) | Compute / Elapsed |
+|---|---|---|
+| First prompt | `22:52:14` | `0:00` |
+| Found Lib.ru source, converted KOI8-R → MD, ingested 734 segments | `22:54–22:56` | ~1 min compute |
+| Glossary extracted (`or-free`, 42 terms) + fixed 6 entries | `23:01–23:02` | **30s** compute |
+| First readable Ch 1 EPUB/PDF (`or-free`) | `23:04:41` | **1m17s** compute *(~12.5m from start)* |
+| Free-tier checks (`gemma-4:free` & `glm-5.3:free` 429, `nemotron-free`) | `23:06–23:08` | ~1 min compute |
+| 3-way closed bake-off (`haiku55`, `gem35lite`, `sonnet56`, parallel) | `23:17–23:18` | **39s** compute |
+| 5-way open bake-off (`ds-v41`, `gemma4-31b`, `qwen37`, `ds-v3`, `mistral4` killed) | `23:23–23:25` | **~2m30s** compute |
+| Full novel on `gemma4-31b` (717 remaining segs) + QA + 4 EPUB/PDF builds | `23:32–23:45:42` | **12m55s** compute *(4-way Muse/Mistral-5 bake-off ran **in parallel** in 1m20s)* |
+
+*(Afterward, `23:49–00:07` added ~18 minutes to push this repo, deliver the EPUB to a phone, run a security/copyright audit, archive `legacy/`, add the root README, and rename `master` → `main`.)*
+
+---
+
 ## Exact Cumulative Spend (OpenRouter, Dec 29 2026)
 
 | Run | Spend |
