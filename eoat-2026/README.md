@@ -1,8 +1,8 @@
 # Julio Jurenito — EOAT v2 Translation (2026)
 
-Complete Russian-to-English proof translation of Ilya Ehrenburg's *The Extraordinary Adventures of Julio Jurenito* (*Необычайные похождения Хулио Хуренито*, 1921/1922) — **734 segments across 36 sections** (title + subtitle, *Introduction*, and Chapters 1–34, ~71,000 source words).
+Complete Russian-to-English **unproofread AI draft** translation of Ilya Ehrenburg's *The Extraordinary Adventures of Julio Jurenito* (*Необычайные похождения Хулио Хуренито*, 1921/1922) — **734 segments across 36 sections** (title + subtitle, *Introduction*, and Chapters 1–34, ~71,000 source words).
 
-Existing files at the root of this repository (`Julio-en-ru-amzn.txt`, `Julio-ru2.txt_ru_en_amazon.txt`, `lewis.txt`) were left untouched.
+Existing earlier files have been archived under [`../legacy/`](../legacy/).
 
 ## Read the Full Draft (`google/gemma-4-31b-it` — `$0.0643`)
 
